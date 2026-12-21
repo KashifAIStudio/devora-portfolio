@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kashif Noor is an aspiring frontend developer building modern, responsive and user-friendly web experiences with HTML, CSS, JavaScript and React."
+    />
+    <meta name="theme-color" content="#090B12" />
+    <meta property="og:title" content="Kashif Noor — Aspiring Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Building modern digital experiences with creativity and code."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Kashif Noor — Aspiring Frontend Developer</title>
+    <script>
+      // Apply the saved theme before first paint so the page does not flash.
+      (function () {
+        try {
+          var saved = localStorage.getItem('kn-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
